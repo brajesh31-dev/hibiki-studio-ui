@@ -1,0 +1,4 @@
+# Beat Tape
+Original late-night anime beat producer and a tactile 16-step, three-track drum machine. Toggle kick, clap and hat pads, set 60–160 BPM, play and stop, clear or restore the sample pattern. The playhead is driven by elapsed monotonic time and skips missed steps rather than catching up in a burst. Each enabled step triggers an original local synthesized sound only when sound has explicitly been enabled. Sound is off by default, modest level, no recording or copyrighted music.
+
+Serve standalone or pack locally with `npm pack ./beat-sequencer`. Package name reserved; no npm publishing. Original WebP: `assets/night-beat-producer.webp`. Keyboard/touch and reduced motion supported. The bubbling `hibiki-beat-change` event provides BPM, playing state, step, enabled patterns and actual tracks for that step. No network or runtime dependencies.
