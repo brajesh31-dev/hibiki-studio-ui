@@ -1,0 +1,4 @@
+# Key Shift
+An original anime songwriter and two editable local melody strips. Choose eight MIDI pitches from 48–84; transpose each by the same integer semitone offset from −12 to +12. The resulting pitch values and octave names are exact. Play source or shifted phrase on demand, using original equal-tempered triangle oscillators and actual audio-context timing; stop immediately mutes/disconnects. Sample phrase is original; no copied recordings or autoplay.
+
+Serve standalone or pack locally with `npm pack ./melody-transpose`. Package name reserved, no npm publishing. Original WebP: `assets/night-songwriter.webp`. Keyboard/touch and reduced-motion support; no network runtime dependencies. The bubbling `hibiki-transpose-change` event reports copied source/transposed note arrays, semitone offset and playback state.
