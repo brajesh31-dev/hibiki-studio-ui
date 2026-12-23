@@ -1,0 +1,4 @@
+# Tone Envelope
+An original anime synthesizer designer and an actual linear ADSR editor. Attack, decay and release range 10–1000 ms, sustain 0–100%, fixed hold 500 ms. The SVG plots the same five piecewise points used to schedule Web Audio gain automation on an original quiet 220 Hz triangle tone. Explicit Play initiates synthesis; the playhead follows actual audio-context time. Stop mutes/disconnects, reset restores defaults. Audio off until explicitly requested, no recordings or external sounds.
+
+Serve standalone or locally pack with `npm pack ./envelope-shaper`. Package name reserved, no npm publishing. Original generated WebP: `assets/envelope-designer.webp`. Native keyboard controls and reduced motion; no runtime dependencies or network. The bubbling `hibiki-envelope-change` event includes parameters, fixed hold time and total length.
