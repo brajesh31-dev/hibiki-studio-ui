@@ -1,0 +1,4 @@
+# Four Tracks
+An original illustrated anime audio engineer and a working local four-channel synth mixer. Each original sine/triangle oscillator has a real gain node and stereo panner, with separate volume, mute and pan controls. Gain meters show configured effective gain (not measured audio peaks). A modest master gain limits output. Explicit Play creates and starts the oscillators; Stop mutes and disconnects all audio. Reset stops sound and restores parameters. No copyrighted music, external audio or autoplay.
+
+Serve standalone or pack locally with `npm pack ./synth-mixer`. Package name reserved; no npm publishing. Original WebP: `assets/night-audio-engineer.webp`. Native keyboard/touch and reduced-motion support. The bubbling `hibiki-mixer-change` event includes playing state and copied real channel configuration. No network or dependencies.
