@@ -1,0 +1,4 @@
+# Pulse Mark
+An original anime violinist and tactile wooden metronome. Tap to estimate BPM from the average of the latest five valid elapsed intervals (250–1500 ms); a gap longer than two seconds resets the tap sample. Set 40–240 BPM manually or start/stop a monotonic metronome that skips missed beats rather than producing a burst. The physical pendulum and beat count follow real elapsed tempo. Optional soft original synthesized clicks are off by default; sound requires user interaction and stops immediately.
+
+Serve standalone or use `npm pack ./tempo-tap` to install locally. Reserved package name, no npm publication. Original generated WebP: `assets/metronome-violinist.webp`. Native keyboard/touch and reduced-motion support, no network or dependencies. The bubbling `hibiki-tempo-change` event includes tempo, running state, beat count and measured intervals.
