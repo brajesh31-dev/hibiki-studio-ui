@@ -1,0 +1,4 @@
+# Chord Room
+An original anime keyboardist and an accessible pitch-class piano. Select any root, major/minor/diminished/augmented quality, and root position or inversion. Standard semitone intervals construct exact MIDI note values; inversions move the lowest note up an octave. The keys show pitch classes (one octave visually) and the note card lists actual octaves. Explicit Play synthesizes the selected chord at true equal-tempered frequencies with a modest gain; Stop mutes immediately. No copyrighted songs or autoplay.
+
+Serve standalone or pack locally with `npm pack ./chord-keyboard`. Reserved package name; no npm publishing. Original generated WebP `assets/night-keyboardist.webp`. Native keyboard/touch, reduced motion, no network runtime dependencies. The bubbling `hibiki-chord-change` event reports root, quality, inversion, exact MIDI notes, names, frequencies and playback state.
