@@ -1,0 +1,4 @@
+# Press to Tape
+An original anime studio archivist and eight-event punched paper strip. Choose MIDI note pitches 48–84 or rests, length 240/480/960 ticks and velocity 1–127, plus 60–180 BPM. The visual roll and duration derive from actual event data. Download real Standard MIDI File format 0 (one track, 480 ticks per quarter, tempo meta-event, note-on/off, rest delta times, end-of-track) or pretty printed JSON. The MIDI and JSON contain the same edited original event values, not recorded music. No upload or playback.
+
+Serve standalone or pack locally using `npm pack ./pattern-export`. Reserved package name, no npm publishing. Original WebP: `assets/studio-archivist.webp`. Native keyboard/touch and reduced motion; no runtime dependencies or network requests. The bubbling `hibiki-pattern-change` event contains copied events, BPM, total ticks and ticks per quarter.
