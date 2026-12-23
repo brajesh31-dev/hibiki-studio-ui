@@ -1,0 +1,4 @@
+# Tape Loop
+An original anime reel-to-reel sound editor and a four-second locally generated original tone phrase. The plotted min/max waveform comes directly from the same Float32 samples copied into the playback AudioBuffer. Edit start and end (50 ms increments, at least 100 ms apart); explicit Play loops the exact selected buffer times. The playhead derives from the actual AudioContext clock. Stop mutes/disconnects, reset restores the 500–2500 ms region. Playback level is modest; no audio uploads, recordings, copyrighted music or autoplay.
+
+Serve standalone or use `npm pack ./waveform-loop` locally. Package name reserved, no registry publishing. Original generated WebP: `assets/tape-editor.webp`. Keyboard/touch controls and reduced motion. No dependencies or network. The bubbling `hibiki-loop-change` event includes selected start/end/duration, sample rate and playback state.
