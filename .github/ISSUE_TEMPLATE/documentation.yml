@@ -1,0 +1,29 @@
+name: Documentation correction
+description: Correct actual source, non-reproducing event schema, rights or availability claim.
+title: "[Docs]: "
+body:
+  - type: input
+    id: path
+    attributes:
+      label: Exact existing document and source revision
+    validations:
+      required: true
+  - type: textarea
+    id: issue
+    attributes:
+      label: Inaccurate claim or missing guidance
+      description: Actual source evidence without musical data, protected media or personal details.
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: Accurate correction
+      description: Retain eight source controls and visuals, distinguish silent tests, Pages and code-only eligibility.
+    validations:
+      required: true
+  - type: textarea
+    id: checks
+    attributes:
+      label: Verification
+      description: Exact paths/links or silent evidence; no playback, MIDI or media output.
