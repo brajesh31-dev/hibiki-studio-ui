@@ -1,0 +1,44 @@
+{
+  "slug": "beat-sequencer",
+  "event": "hibiki-beat-change",
+  "targetId": "beat",
+  "bubbles": true,
+  "composed": false,
+  "cancelable": false,
+  "projection": "beat",
+  "initial": null,
+  "steps": [
+    {
+      "action": "press",
+      "selector": "#tempo",
+      "expect": {
+        "bpm": 101,
+        "playing": false,
+        "step": -1,
+        "trackCount": 3,
+        "patternShape": true,
+        "activeTrackCount": 0
+      },
+      "value": "ArrowRight"
+    },
+    {
+      "action": "press",
+      "selector": "#tempo",
+      "expect": {
+        "bpm": 100,
+        "playing": false,
+        "step": -1,
+        "trackCount": 3,
+        "patternShape": true,
+        "activeTrackCount": 0
+      },
+      "value": "ArrowLeft"
+    }
+  ],
+  "initialDom": [
+    {
+      "selector": "#tempo",
+      "value": "100"
+    }
+  ]
+}
