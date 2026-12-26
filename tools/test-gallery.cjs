@@ -33,6 +33,14 @@ const root = path.resolve(__dirname, '..'),
         viewport: { width, height: 900 },
         reducedMotion: width === 320 ? 'reduce' : 'no-preference'
       });
+      // Fail closed if an unexpected audio or export operation is attempted.
+      await page.addInitScript(() => {
+        const forbidden = () => { throw new Error('Audio generation/playback is prohibited in this test'); };
+        for (const key of ['AudioContext','webkitAudioContext','OfflineAudioContext','webkitOfflineAudioContext','Audio']) {
+          Object.defineProperty(window,key,{value:forbidden,configurable:false,writable:false});
+        }
+        Object.defineProperty(HTMLMediaElement.prototype,'play',{value:forbidden,configurable:false,writable:false});
+      });
       const errors = [];
       page.on('pageerror', (e) => errors.push(e.message));
       page.on('response', (r) => {
