@@ -1,0 +1,45 @@
+{
+  "slug": "chord-keyboard",
+  "event": "hibiki-chord-change",
+  "targetId": "chords",
+  "bubbles": true,
+  "composed": false,
+  "cancelable": false,
+  "projection": "chord",
+  "initial": {
+    "rootType": true,
+    "quality": "major",
+    "inversion": 0,
+    "noteCount": 3,
+    "parallelShape": true,
+    "playing": false
+  },
+  "steps": [
+    {
+      "action": "select",
+      "selector": "#inversion",
+      "expect": {
+        "rootType": true,
+        "quality": "major",
+        "inversion": 1,
+        "noteCount": 3,
+        "parallelShape": true,
+        "playing": false
+      },
+      "value": "1"
+    },
+    {
+      "action": "select",
+      "selector": "#inversion",
+      "expect": {
+        "rootType": true,
+        "quality": "major",
+        "inversion": 0,
+        "noteCount": 3,
+        "parallelShape": true,
+        "playing": false
+      },
+      "value": "0"
+    }
+  ]
+}
