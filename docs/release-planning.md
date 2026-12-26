@@ -17,3 +17,7 @@ The existing source-review package manifests include local visuals and material-
 5. Confirm actual authorized release/artifact evidence before claiming publication. Planned package names are not registry availability; no npm submission.
 
 No publication, external registry, workflow/source change or media generation is authorized by this guide. See [testing](testing.md), [privacy](privacy.md), [governance](governance.md), [license](../LICENSE).
+
+## Verified outcome
+
+The original code-only roster is limited to four generic source controls plus umbrella. The exact commit `d95b90dbeaebfc78b5bde582492ee7ad219fd195` passed the required checks and [publication run](https://github.com/brajesh31-dev/hibiki-studio-ui/actions/runs/51973846200) passed all six jobs. Five public GitHub Packages and five named prereleases were verified with all 15 release asset hashes and sizes. No source-only components were re-distributed; ten npm stage-ready archives remain unsubmitted. [Exact archive inventory](STAGING-INVENTORY.md) records the confirmed versions and scope.
