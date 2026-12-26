@@ -1,0 +1,88 @@
+{
+  "version": "0.1.0",
+  "reviewedSourceCommit": "24ec9cc8716e089cf9abe06d87b9cd93817d5b63",
+  "controls": [
+    {
+      "slug": "tempo-tap",
+      "name": "Pulse Mark",
+      "description": "Pulse Mark, an anime tap-tempo and actual local metronome.",
+      "files": [
+        {
+          "path": "tempo-tap/tempo-tap.js",
+          "sha256": "91af1899713340eda8beb60672fc96ff0944985cb232a499aa591bbe93d7e732"
+        },
+        {
+          "path": "tempo-tap/tempo-tap.css",
+          "sha256": "434252d383b2c616aacf3b919e834c283babbcb40c2b2530abd9d6bde77a1257"
+        },
+        {
+          "path": "types/tempo-tap.d.ts",
+          "sha256": "84c23e864c15fc6b41021782dfba4c549024efeb60ea5dc0f434ed8473e46762"
+        }
+      ]
+    },
+    {
+      "slug": "synth-mixer",
+      "name": "Four Tracks",
+      "description": "Four Tracks, an original anime local tone mixer with actual gain and pan.",
+      "files": [
+        {
+          "path": "synth-mixer/synth-mixer.js",
+          "sha256": "b9d70a7552d8a736b3077d345d13a0780f268e7e66dee34eb2eee6e21c967b94"
+        },
+        {
+          "path": "synth-mixer/synth-mixer.css",
+          "sha256": "4b7ecfe6978d8a245baac5bbe55b60bf6da5c64b082c7e6d585df27935c85694"
+        },
+        {
+          "path": "types/synth-mixer.d.ts",
+          "sha256": "a58f1665b18e63f6523ff2c034ae426bfdca59f12ea73c80c555ff84fc06acee"
+        }
+      ]
+    },
+    {
+      "slug": "chord-keyboard",
+      "name": "Chord Room",
+      "description": "Chord Room, an anime pitch-class keyboard with actual local synthesized voicings.",
+      "files": [
+        {
+          "path": "chord-keyboard/chord-keyboard.js",
+          "sha256": "dd038acbe0d26d0da27652b6aa0290b3467f9ed7a7cdcf9f4af3e92ad6f00829"
+        },
+        {
+          "path": "chord-keyboard/chord-keyboard.css",
+          "sha256": "2b56cd05ffde53c6232fec75f8e4f9cc7ad1b86e8af7eff17bbc5a4d01877c4d"
+        },
+        {
+          "path": "types/chord-keyboard.d.ts",
+          "sha256": "d6cfc926c32e0563c067ae7833c7d6674041e6e6f9a7f7e723a5e8532845c74e"
+        }
+      ]
+    },
+    {
+      "slug": "envelope-shaper",
+      "name": "Tone Envelope",
+      "description": "Tone Envelope, an anime ADSR editor with actual local gain automation.",
+      "files": [
+        {
+          "path": "envelope-shaper/envelope-shaper.js",
+          "sha256": "d4b49acd983cc3c86fbfa05269b09817952620311f3f687d7c09783026d8cce9"
+        },
+        {
+          "path": "envelope-shaper/envelope-shaper.css",
+          "sha256": "86694d03b9e9a501aaa7ee8ef89dcdee00a8088f1e4e809eaced1b76ea926427"
+        },
+        {
+          "path": "types/envelope-shaper.d.ts",
+          "sha256": "4aa4d0b584c415b294167bf8aa14c6b51f80ba2e10f11c9d6bc8a781abd248b3"
+        }
+      ]
+    }
+  ],
+  "held": {
+    "beat-sequencer": "Fixed sample rhythm/source sound logic; retain as source gallery pending separate provenance review.",
+    "waveform-loop": "Synthetic signal array constructed on initialization; source-only, no browser or package execution.",
+    "melody-transpose": "Fixed musical phrase payload; separately review provenance before new distribution.",
+    "pattern-export": "Fixed musical event payload and MIDI export; source-only pending separate provenance review."
+  }
+}
