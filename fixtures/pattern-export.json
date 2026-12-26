@@ -1,0 +1,42 @@
+{
+  "slug": "pattern-export",
+  "event": "hibiki-pattern-change",
+  "targetId": "press",
+  "bubbles": true,
+  "composed": false,
+  "cancelable": false,
+  "projection": "pattern",
+  "initial": {
+    "bpm": 100,
+    "ticksPerQuarter": 480,
+    "eventCount": 8,
+    "eventShape": true,
+    "totalTicksShape": true
+  },
+  "steps": [
+    {
+      "action": "press",
+      "selector": "#tempo",
+      "expect": {
+        "bpm": 101,
+        "ticksPerQuarter": 480,
+        "eventCount": 8,
+        "eventShape": true,
+        "totalTicksShape": true
+      },
+      "value": "ArrowRight"
+    },
+    {
+      "action": "press",
+      "selector": "#tempo",
+      "expect": {
+        "bpm": 100,
+        "ticksPerQuarter": 480,
+        "eventCount": 8,
+        "eventShape": true,
+        "totalTicksShape": true
+      },
+      "value": "ArrowLeft"
+    }
+  ]
+}
