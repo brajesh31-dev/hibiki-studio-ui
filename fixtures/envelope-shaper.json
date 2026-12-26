@@ -1,0 +1,48 @@
+{
+  "slug": "envelope-shaper",
+  "event": "hibiki-envelope-change",
+  "targetId": "envelope",
+  "bubbles": true,
+  "composed": false,
+  "cancelable": false,
+  "projection": "full",
+  "initial": {
+    "attack": 80,
+    "decay": 180,
+    "sustain": 45,
+    "release": 300,
+    "hold": 500,
+    "total": 1060,
+    "playing": false
+  },
+  "steps": [
+    {
+      "action": "press",
+      "selector": "input[aria-label=\"Attack (ms)\"]",
+      "expect": {
+        "attack": 90,
+        "decay": 180,
+        "sustain": 45,
+        "release": 300,
+        "hold": 500,
+        "total": 1070,
+        "playing": false
+      },
+      "value": "ArrowRight"
+    },
+    {
+      "action": "press",
+      "selector": "input[aria-label=\"Release (ms)\"]",
+      "expect": {
+        "attack": 90,
+        "decay": 180,
+        "sustain": 45,
+        "release": 290,
+        "hold": 500,
+        "total": 1060,
+        "playing": false
+      },
+      "value": "ArrowLeft"
+    }
+  ]
+}
