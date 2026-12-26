@@ -17,14 +17,14 @@ This limitation applies to the new distributable archives, not removal of existi
 
 ## Package preview and registry boundaries
 
-| Destination | Scope | Prepared count |
+| Destination | Scope | Archive count |
 |---|---|---:|
 | GitHub Packages | @brajesh31-dev | 5 |
 | Named GitHub prereleases (four individual plus umbrella) | This repository | 5 |
 | Personal npm, stage-ready only | @brajesh31 | 5 |
 | Organization npm, stage-ready only | @brajesh31-dev | 5 |
 
-The intended version is 0.1.0. Confirm each exact scoped version is actually available before installing. GitHub Packages and the public npm registry are different destinations. Actual npm staged submissions remain deferred by the owner. No archives should be directly pushed to npm or security settings changed.
+Version 0.1.0 is verified public on GitHub Packages only. Confirm each exact scoped version is actually available before installing. GitHub Packages and the public npm registry are different destinations. Actual npm staged submissions remain deferred by the owner. No archives should be directly pushed to npm or security settings changed.
 
 | Control | Umbrella entry | Individual GitHub Packages install |
 |---|---|---|
@@ -66,3 +66,7 @@ Pages deployment copies unchanged source gallery assets and adds canonical URLs,
 ## Security and local state
 
 The browser-native studio controls are local, not a hosted account or professional audio processing system. Existing export capabilities may expose creative user data if the user chooses to export; do not generate, read or share music or exports as part of new maintenance. Code integrity does not establish rights to a composition. Existing assets remain distinct from the original software MIT license. [Security](../SECURITY.md) · [Privacy](privacy.md) · [Integration](integration.md) · [Governance](governance.md).
+
+## Verified limited release
+
+Exact source commit `d95b90dbeaebfc78b5bde582492ee7ad219fd195` passed all four hosted checks. Five public GitHub Packages and their five individually named prereleases (four controls plus limited umbrella) were verified. Every one of the 15 release attachments matched exact local preparation evidence, and the [release run](https://github.com/brajesh31-dev/hibiki-studio-ui/actions/runs/51973846200) passed all six jobs. [Durable archive inventory](STAGING-INVENTORY.md) records 15 archives, including ten unsubmitted npm archives. No sound, audio, waveform generation or MIDI was produced in verification; the four source-only controls remain outside these packages. Nine live canonical sitemap pages were verified by HTTP retrieval only. CDN byte verification remains unverified due to network restriction.
