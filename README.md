@@ -96,3 +96,7 @@ Current scope is documentation, governance and safe verification of the existing
 ## Limited code-only distribution
 
 The four reviewed generic control runtimes and umbrella are prepared separately from the illustrated eight-control source gallery. [Distribution guide](docs/DISTRIBUTION.md) details exact install commands, the four source-only exceptions, silent test coverage and public npm deferral. No actual registry availability is asserted until verified.
+
+### Verified limited v0.1.0 distribution
+
+Four original generic studio control runtimes and the limited umbrella are now verified public on GitHub Packages. [Five named prereleases](https://github.com/brajesh31-dev/hibiki-studio-ui/releases) have all 15 attachments verified. [Publication run](https://github.com/brajesh31-dev/hibiki-studio-ui/actions/runs/51973846200) · [exact archive inventory](docs/STAGING-INVENTORY.md) · [distribution guide](docs/DISTRIBUTION.md). Four sample-bearing or export-bearing components remain source-gallery-only pending review. Ten public npm archives are stage-ready only, none submitted. The original eight-control illustrated gallery is unchanged, and the new CI performs silent state checks only.
