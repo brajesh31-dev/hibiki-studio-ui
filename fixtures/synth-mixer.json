@@ -1,0 +1,172 @@
+{
+  "slug": "synth-mixer",
+  "event": "hibiki-mixer-change",
+  "targetId": "mixer",
+  "bubbles": true,
+  "composed": false,
+  "cancelable": false,
+  "projection": "mixer",
+  "initial": {
+    "playing": false,
+    "channels": [
+      {
+        "name": "Bass",
+        "gain": 45,
+        "pan": -35,
+        "mute": false,
+        "effectiveGain": 45,
+        "mediaShape": true
+      },
+      {
+        "name": "Keys",
+        "gain": 35,
+        "pan": 20,
+        "mute": false,
+        "effectiveGain": 35,
+        "mediaShape": true
+      },
+      {
+        "name": "Pad",
+        "gain": 30,
+        "pan": 0,
+        "mute": false,
+        "effectiveGain": 30,
+        "mediaShape": true
+      },
+      {
+        "name": "Lead",
+        "gain": 20,
+        "pan": 35,
+        "mute": false,
+        "effectiveGain": 20,
+        "mediaShape": true
+      }
+    ]
+  },
+  "steps": [
+    {
+      "action": "press",
+      "selector": "input[aria-label=\"Bass gain\"]",
+      "expect": {
+        "playing": false,
+        "channels": [
+          {
+            "name": "Bass",
+            "gain": 46,
+            "pan": -35,
+            "mute": false,
+            "effectiveGain": 46,
+            "mediaShape": true
+          },
+          {
+            "name": "Keys",
+            "gain": 35,
+            "pan": 20,
+            "mute": false,
+            "effectiveGain": 35,
+            "mediaShape": true
+          },
+          {
+            "name": "Pad",
+            "gain": 30,
+            "pan": 0,
+            "mute": false,
+            "effectiveGain": 30,
+            "mediaShape": true
+          },
+          {
+            "name": "Lead",
+            "gain": 20,
+            "pan": 35,
+            "mute": false,
+            "effectiveGain": 20,
+            "mediaShape": true
+          }
+        ]
+      },
+      "value": "ArrowRight"
+    },
+    {
+      "action": "click",
+      "selector": "button[aria-label=\"Mute Bass\"]",
+      "expect": {
+        "playing": false,
+        "channels": [
+          {
+            "name": "Bass",
+            "gain": 46,
+            "pan": -35,
+            "mute": true,
+            "effectiveGain": 0,
+            "mediaShape": true
+          },
+          {
+            "name": "Keys",
+            "gain": 35,
+            "pan": 20,
+            "mute": false,
+            "effectiveGain": 35,
+            "mediaShape": true
+          },
+          {
+            "name": "Pad",
+            "gain": 30,
+            "pan": 0,
+            "mute": false,
+            "effectiveGain": 30,
+            "mediaShape": true
+          },
+          {
+            "name": "Lead",
+            "gain": 20,
+            "pan": 35,
+            "mute": false,
+            "effectiveGain": 20,
+            "mediaShape": true
+          }
+        ]
+      }
+    },
+    {
+      "action": "click",
+      "selector": "button[aria-label=\"Mute Bass\"]",
+      "expect": {
+        "playing": false,
+        "channels": [
+          {
+            "name": "Bass",
+            "gain": 46,
+            "pan": -35,
+            "mute": false,
+            "effectiveGain": 46,
+            "mediaShape": true
+          },
+          {
+            "name": "Keys",
+            "gain": 35,
+            "pan": 20,
+            "mute": false,
+            "effectiveGain": 35,
+            "mediaShape": true
+          },
+          {
+            "name": "Pad",
+            "gain": 30,
+            "pan": 0,
+            "mute": false,
+            "effectiveGain": 30,
+            "mediaShape": true
+          },
+          {
+            "name": "Lead",
+            "gain": 20,
+            "pan": 35,
+            "mute": false,
+            "effectiveGain": 20,
+            "mediaShape": true
+          }
+        ]
+      }
+    }
+  ]
+}
