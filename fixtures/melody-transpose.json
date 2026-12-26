@@ -1,0 +1,45 @@
+{
+  "slug": "melody-transpose",
+  "event": "hibiki-transpose-change",
+  "targetId": "transpose",
+  "bubbles": true,
+  "composed": false,
+  "cancelable": false,
+  "projection": "transpose",
+  "initial": {
+    "sourceCount": 8,
+    "transposedCount": 8,
+    "arrayShape": true,
+    "semitones": 0,
+    "playing": null,
+    "step": -1
+  },
+  "steps": [
+    {
+      "action": "press",
+      "selector": "#shift",
+      "expect": {
+        "sourceCount": 8,
+        "transposedCount": 8,
+        "arrayShape": true,
+        "semitones": 1,
+        "playing": null,
+        "step": -1
+      },
+      "value": "ArrowRight"
+    },
+    {
+      "action": "press",
+      "selector": "#shift",
+      "expect": {
+        "sourceCount": 8,
+        "transposedCount": 8,
+        "arrayShape": true,
+        "semitones": 0,
+        "playing": null,
+        "step": -1
+      },
+      "value": "ArrowLeft"
+    }
+  ]
+}
