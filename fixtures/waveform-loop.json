@@ -1,0 +1,44 @@
+{
+  "slug": "waveform-loop",
+  "event": "hibiki-loop-change",
+  "targetId": "loop",
+  "bubbles": true,
+  "composed": false,
+  "cancelable": false,
+  "projection": "full",
+  "initial": {
+    "startMs": 500,
+    "endMs": 2500,
+    "durationMs": 2000,
+    "playing": false,
+    "sampleRate": 22050
+  },
+  "steps": [
+    {
+      "action": "press",
+      "selector": "#start",
+      "value": "ArrowRight",
+      "expect": {
+        "startMs": 550,
+        "endMs": 2500,
+        "durationMs": 1950,
+        "playing": false,
+        "sampleRate": 22050
+      }
+    },
+    {
+      "action": "press",
+      "selector": "#end",
+      "value": "ArrowLeft",
+      "expect": {
+        "startMs": 550,
+        "endMs": 2450,
+        "durationMs": 1900,
+        "playing": false,
+        "sampleRate": 22050
+      }
+    }
+  ],
+  "sourceOnly": true,
+  "limitation": "Existing runtime synthesizes a signal during initial script execution even without an AudioContext. This fixture is source-inspection only; browser execution is intentionally excluded, and no signal, audio, or export is generated. Boundary transitions are static source-derived expectations, never executed."
+}
