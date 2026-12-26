@@ -1,0 +1,40 @@
+{
+  "slug": "tempo-tap",
+  "event": "hibiki-tempo-change",
+  "targetId": "pulse",
+  "bubbles": true,
+  "composed": false,
+  "cancelable": false,
+  "projection": "full",
+  "initial": null,
+  "steps": [
+    {
+      "action": "press",
+      "selector": "#tempo",
+      "expect": {
+        "bpm": 121,
+        "running": false,
+        "beat": 0,
+        "intervals": []
+      },
+      "value": "ArrowRight"
+    },
+    {
+      "action": "press",
+      "selector": "#tempo",
+      "expect": {
+        "bpm": 120,
+        "running": false,
+        "beat": 0,
+        "intervals": []
+      },
+      "value": "ArrowLeft"
+    }
+  ],
+  "initialDom": [
+    {
+      "selector": "#tempo",
+      "value": "120"
+    }
+  ]
+}
