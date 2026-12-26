@@ -1,0 +1,31 @@
+name: Accessibility or motion barrier
+description: Report actual native control or visual-state problem under silent review.
+title: "[Accessibility]: "
+body:
+  - type: input
+    id: component
+    attributes:
+      label: Existing component and exact source/Pages revision
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Browser, width, zoom, input and assistive technology
+      description: Include normal/reduced motion and silent/no-output scope.
+    validations:
+      required: true
+  - type: textarea
+    id: state
+    attributes:
+      label: Actual label, role, focus, state or motion barrier
+      description: Non-reproducing evidence only; no scores, pitch arrays, sound or MIDI.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Safe acceptance evidence
+      description: Use actual visual state/nonproducing mock; report held checks.
+    validations:
+      required: true
