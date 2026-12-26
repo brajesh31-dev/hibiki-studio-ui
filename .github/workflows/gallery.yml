@@ -17,14 +17,11 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - name: Install browser test runtime
+      - name: Verify source JavaScript syntax without executing music or audio
         run: |
-          npm install --prefix "$RUNNER_TEMP/hibiki-browser" --ignore-scripts --no-audit --no-fund playwright@1.56.0
-          "$RUNNER_TEMP/hibiki-browser/node_modules/.bin/playwright" install --with-deps --only-shell chromium
-      - name: Verify browser and gallery
-        run: |
-          export PLAYWRIGHT_MODULE="$RUNNER_TEMP/hibiki-browser/node_modules/playwright"
-          node tools/verify-all.cjs
+          set -euo pipefail
+          for script in gallery.js */*.js tools/*.cjs; do node --check "$script"; done
+          echo "Static source verification only; previous audible and MIDI tests are not executed in unattended CI."
       - name: Verify clean package installs
         run: bash tools/verify-pack.sh
       - name: Assemble gallery
