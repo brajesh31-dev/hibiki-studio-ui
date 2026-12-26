@@ -1,0 +1,9 @@
+# Maintenance governance
+
+Current scope: existing eight Hibiki Studio components and repository only. Preserve supplied original source, visual gallery, artwork, code notices and existing function. No new components/repos or filler. Do not compose, reproduce, render or assemble music; no actual audio/MIDI/sample generation, playback/export, protected musical payload, or external source fetch. Silent nonproducing review only. Original-code eligibility and rights review separate; no actual npm submission.
+
+Identify exact current head and actual improvement. One genuine changed file per commit on main, subject to repository protection/review. Preserve unrelated paths and provenance. Do not fabricate issues, PRs, commit counts, tests or release claims. Verify changed path and remote readback. Stop uncertain/denied operations without bypass. No weakening or skipping assertions disguised as passing tests; document held audio/export operations honestly.
+
+Source inventory, static syntax, existing source archive installation, authorized silent browser gate, exact CI, actual Pages and verified code-only artifact are distinct outcomes. Historical assertions and pass do not establish current run. Do not copy notes, patterns, timing sequences or musical data into issue reports or tests. Original-code artifact review excludes artwork/media/protected music and material-bearing source without provenance. No external communication or publication by this docs-only change.
+
+Use issue/PR forms only for actual reproducible source, accessibility or factual problems; use non-reproducing evidence, no real media or protected content. Close issues only after verified correction. See [contributing](../CONTRIBUTING.md), [testing](testing.md), [security](../SECURITY.md), [release planning](release-planning.md).
