@@ -1,0 +1,37 @@
+name: Existing studio control defect
+description: Report a real visual or local semantic problem without producing music/audio or MIDI.
+title: "[Bug]: "
+body:
+  - type: input
+    id: path
+    attributes:
+      label: Existing chapter and exact route
+    validations:
+      required: true
+  - type: input
+    id: revision
+    attributes:
+      label: Exact source commit or Pages run
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and observed visual/control state
+      description: No exact notes, pattern arrays, samples, audio or MIDI.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Safe nonproducing reproduction
+      description: Browser, viewport, input/keyboard, motion preference; use silent mock or mark output operation held.
+    validations:
+      required: true
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Safety
+      options:
+        - label: No private or protected media/data, no audio/MIDI generation/playback, no public vulnerability disclosure.
+          required: true
